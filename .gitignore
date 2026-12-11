@@ -37,3 +37,6 @@ hw06_cloud_classification/smoke_artifacts*/
 .cache/
 **/.cache/
 hw08_transformers_rucola/checkpoints/
+
+# HW10 Amazon reviews cache
+hw10_amazon_recommender/data/

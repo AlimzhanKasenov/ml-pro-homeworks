@@ -79,3 +79,9 @@ RuBERT fine-tuning, RuGPT3 zero/few-shot и RuT5 fine-tuning на задаче
 
 Очистка и выравнивание почасового ряда UCI Metro Interstate Traffic Volume,
 сравнение baseline, Ridge и HistGradientBoosting, недельный прогноз с интервалом.
+
+## HW10 — Рекомендательная система Amazon
+
+Сравнение Popularity, ItemKNN и EASE на категории Software из Amazon Reviews 2018.
+Хронологический leave-one-out, метрики HR@10, MRR@10, NDCG@10 и охват каталога.
+[Ноутбук HW10](hw10_amazon_recommender/hw10_amazon_recommender.ipynb)
